@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ferrari Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[#111] text-white font-sans">
+    <header
+      class="bg-[#111] py-4 border-b border-gray-800 fixed top-0 w-full z-50"
+    >
+      <div class="container mx-auto flex justify-between items-center px-6">
+        <img
+          src="img/./Vector.svg"
+          alt="Logo"
+          class="w-10 h-10 hover:scale-110 transition duration-300"
+          data-aos="fade-right"
+        />
+
+        <nav
+          class="hidden md:flex gap-8 font-medium text-gray-200"
+          data-aos="fade-down"
+        >
+          <a href="#" class="hover:text-red-500 transition">Услуги</a>
+          <a href="#" class="hover:text-red-500 transition">Преимущества</a>
+          <a href="#" class="hover:text-red-500 transition">Наши работы</a>
+          <a href="#" class="hover:text-red-500 transition">Контакты</a>
+        </nav>
+
+        <div class="flex items-center gap-4" data-aos="fade-left">
+          <a
+            href="tel:+79999990990"
+            class="text-lg font-semibold text-white hover:text-red-500 transition"
+            >+7 (999) 999-09-90</a
+          >
+          <div class="flex gap-2">
+            <img
+              src="img/./whatsapp-2 2.png"
+              alt="phone"
+              class="w-6 h-6 hover:scale-110 transition"
+            />
+            <img
+              src="img/./telegram-3 1.png"
+              alt="telegram"
+              class="w-6 h-6 hover:scale-110 transition"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="pt-32 pb-20 relative overflow-hidden">
+      <div
+        class="container mx-auto flex flex-col lg:flex-row items-center justify-between px-6"
+      >
+        <div class="lg:w-1/2 space-y-6" data-aos="fade-right">
+          <h1 class="text-4xl lg:text-5xl font-bold leading-snug">
+            ПРЕВОСХОДСТВО В ОБСЛУЖИВАНИИ
+          </h1>
+          <p class="text-xl text-gray-300">Ваша машина в надежных руках!</p>
+          <a
+            href="#"
+            class="bg-red-600 hover:bg-red-700 hover:shadow-xl px-8 py-3 rounded-lg font-semibold text-white inline-block transition duration-300"
+          >
+            ОСТАВИТЬ ЗАЯВКУ
+          </a>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <div
+              class="flex items-center gap-2 border border-yellow-400 rounded-lg px-4 py-2 hover:bg-yellow-400/10 transition duration-300"
+            >
+              <img src="img/./Mask group (1).svg" alt="flag" class="w-6 h-6" />
+              <span>Специально обученные механики</span>
+            </div>
+            <div
+              class="flex items-center gap-2 border border-yellow-400 rounded-lg px-4 py-2 hover:bg-yellow-400/10 transition duration-300"
+            >
+              <span>Только премиум качество</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="lg:w-1/2 mt-10 lg:mt-0 flex justify-center relative"
+          data-aos="zoom-in"
+        >
+          <img
+            src="img/./image 20.svg"
+            alt="Car"
+            class="w-full max-w-xl drop-shadow-2xl hover:scale-105 transition duration-500"
+          />
+          <h2
+            class="absolute bottom-5 right-5 text-5xl font-extrabold text-white drop-shadow-lg hover:text-red-500 transition duration-300"
+          >
+            F812 SUPER
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#1a1a1a] py-12" data-aos="fade-up">
+      <div class="container mx-auto px-6">
+        <div
+          class="bg-gradient-to-r from-black/70 to-black/50 rounded-2xl p-8 relative overflow-hidden hover:shadow-2xl transition duration-500"
+        >
+          <img
+            src="img/./image 21.png"
+            alt="engine"
+            class="absolute inset-0 w-full h-full object-cover opacity-20"
+          />
+          <div class="relative z-10">
+            <h3 class="text-2xl font-bold text-yellow-400">
+              Чтобы узнать точную стоимость работ,
+            </h3>
+            <p class="text-lg mb-6">запишитесь на бесплатную консультацию</p>
+
+            <form class="flex flex-col md:flex-row gap-4">
+              <input
+                type="text"
+                placeholder="Ваше имя"
+                class="w-full md:w-1/3 px-4 py-3 rounded-lg text-black outline-none focus:ring-2 focus:ring-red-500 transition"
+              />
+              <input
+                type="tel"
+                placeholder="+7 (999) 999-99-99"
+                class="w-full md:w-1/3 px-4 py-3 rounded-lg text-black outline-none focus:ring-2 focus:ring-red-500 transition"
+              />
+              <button
+                class="bg-red-600 hover:bg-red-700 hover:scale-105 px-8 py-3 rounded-lg font-semibold transition duration-300"
+              >
+                ЗАПИСАТЬСЯ
+              </button>
+            </form>
+
+            <p class="text-xs text-gray-400 mt-3">
+              Оставляя заявку, вы даете согласие на обработку персональных
+              данных
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#111] py-16">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-4" data-aos="fade-down">
+          НАШИ УСЛУГИ
+        </h2>
+        <p class="text-gray-300 mb-10" data-aos="fade-up">
+          Снизу мы предоставили список наших услуг по разделам:
+        </p>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./image 21 (1).png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ТЕХ.ОБСЛУЖИВАНИЕ</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./image 22.png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ДИАГНОСТИКА</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./Frame 9.png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ХОДОВАЯ ЧАСТЬ</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./Frame 10.png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ТРАНСМИССИЯ</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./Frame 11.png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ДВИГАТЕЛЬ</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./Frame 12.png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ВЫХЛОПНАЯ СИСТЕМА</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./Frame 13.png "
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">РУЛЕВОЕ УПРАВЛЕНИЕ</div>
+          </div>
+
+          <div
+            class="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg hover:scale-105 transition duration-500"
+          >
+            <img
+              src="img/./Frame 14.png"
+              alt="Service"
+              class="w-full h-40 object-cover"
+            />
+            <div class="p-4 font-semibold">ТОПЛИВНАЯ СИСТЕМА</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#1a1a1a] py-16">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-12" data-aos="fade-down">
+          ПОЧЕМУ СТОИТ ВЫБРАТЬ НАС
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8" data-aos="fade-up">
+          <div
+            class="flex flex-col items-center p-6 hover:scale-105 transition duration-500"
+          >
+            <div
+              class="bg-red-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4"
+            >
+              🏆
+            </div>
+            <h3 class="font-bold text-lg mb-2">Заголовок преимущества</h3>
+            <p class="text-gray-300 text-sm">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center p-6 hover:scale-105 transition duration-500"
+          >
+            <div
+              class="bg-red-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4"
+            >
+              🛠️
+            </div>
+            <h3 class="font-bold text-lg mb-2">Заголовок преимущества</h3>
+            <p class="text-gray-300 text-sm">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center p-6 hover:scale-105 transition duration-500"
+          >
+            <div
+              class="bg-red-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4"
+            >
+              ⏰
+            </div>
+            <h3 class="font-bold text-lg mb-2">Заголовок преимущества</h3>
+            <p class="text-gray-300 text-sm">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#111] py-16">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-10 text-white" data-aos="fade-down">
+          НАШИ РАБОТЫ
+        </h2>
+
+        <div class="relative" data-aos="fade-up">
+          <div
+            id="worksSlider"
+            class="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar"
+          >
+            <div
+              class="min-w-[300px] bg-[#1a1a1a] rounded-lg shadow-lg hover:scale-105 transition duration-500"
+            >
+              <img
+                src="img/./Rectangle 83.png"
+                alt="Work"
+                class="w-full h-48 object-cover rounded-t-lg"
+              />
+              <div class="p-4">
+                <h3 class="text-red-500 font-bold mb-2">Название работы</h3>
+                <p class="text-gray-300 text-sm">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="min-w-[300px] bg-[#1a1a1a] rounded-lg shadow-lg hover:scale-105 transition duration-500"
+            >
+              <img
+                src="img/./Rectangle 83.png"
+                alt="Work"
+                class="w-full h-48 object-cover rounded-t-lg"
+              />
+              <div class="p-4">
+                <h3 class="text-red-500 font-bold mb-2">Название работы</h3>
+                <p class="text-gray-300 text-sm">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="min-w-[300px] bg-[#1a1a1a] rounded-lg shadow-lg hover:scale-105 transition duration-500"
+            >
+              <img
+                src="img/./Rectangle 83.png"
+                alt="Work"
+                class="w-full h-48 object-cover rounded-t-lg"
+              />
+              <div class="p-4">
+                <h3 class="text-red-500 font-bold mb-2">Название работы</h3>
+                <p class="text-gray-300 text-sm">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4 mt-6">
+            <button
+              onclick="slideWorks(-1)"
+              class="w-10 h-10 flex items-center justify-center border border-red-500 text-red-500 rounded-full hover:bg-red-600 hover:text-white transition"
+            >
+              ‹
+            </button>
+            <button
+              onclick="slideWorks(1)"
+              class="w-10 h-10 flex items-center justify-center border border-red-500 text-red-500 rounded-full hover:bg-red-600 hover:text-white transition"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#1a1a1a] py-16">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-10 text-white" data-aos="fade-down">
+          СПИСОК МОДЕЛЕЙ
+        </h2>
+
+        <div class="relative" data-aos="fade-up">
+          <div
+            id="modelsSlider"
+            class="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar"
+          >
+            <div
+              class="min-w-[220px] bg-[#111] border border-red-500 rounded-lg p-4 text-center hover:bg-red-600/20 transition"
+            >
+              <img
+                src="img/./image 25.svg"
+                alt="Car"
+                class="w-full h-28 object-contain mb-2"
+              />
+              <h3 class="font-bold">GTC4LUSSO</h3>
+              <p class="text-gray-400 text-sm">2016-2020</p>
+            </div>
+
+            <div
+              class="min-w-[220px] bg-[#111] border border-red-500 rounded-lg p-4 text-center hover:bg-red-600/20 transition"
+            >
+              <img
+                src="img/./image 25 (1).svg"
+                alt="Car"
+                class="w-full h-28 object-contain mb-2"
+              />
+              <h3 class="font-bold">PUROSANGUE</h3>
+              <p class="text-gray-400 text-sm">2022</p>
+            </div>
+
+            <div
+              class="min-w-[220px] bg-[#111] border border-red-500 rounded-lg p-4 text-center hover:bg-red-600/20 transition"
+            >
+              <img
+                src="img/./image 25 (2).svg"
+                alt="Car"
+                class="w-full h-28 object-contain mb-2"
+              />
+              <h3 class="font-bold">F8</h3>
+              <p class="text-gray-400 text-sm">2019</p>
+            </div>
+
+            <div
+              class="min-w-[220px] bg-[#111] border border-red-500 rounded-lg p-4 text-center hover:bg-red-600/20 transition"
+            >
+              <img
+                src="img/./image 25 (3).svg"
+                alt="Car"
+                class="w-full h-28 object-contain mb-2"
+              />
+              <h3 class="font-bold">812</h3>
+              <p class="text-gray-400 text-sm">2017</p>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4 mt-6">
+            <button
+              onclick="slideModels(-1)"
+              class="w-10 h-10 flex items-center justify-center border border-red-500 text-red-500 rounded-full hover:bg-red-600 hover:text-white transition"
+            >
+              ‹
+            </button>
+            <button
+              onclick="slideModels(1)"
+              class="w-10 h-10 flex items-center justify-center border border-red-500 text-red-500 rounded-full hover:bg-red-600 hover:text-white transition"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#111] py-16">
+      <div
+        class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12"
+      >
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-bold mb-6">КОНТАКТЫ</h2>
+          <p class="mb-4">
+            <span class="text-red-500">📍</span> Россия, г. Москва, улица
+            Пушкина, дом 1, корпус 2
+          </p>
+          <p class="mb-4">
+            <span class="text-red-500">📞</span> +7 (999) 999-09-90
+          </p>
+          <p class="mb-4">
+            <span class="text-red-500">✉️</span> example.email@gmail.com
+          </p>
+          <h3 class="mt-6 font-semibold">МЫ В СОЦИАЛЬНЫХ СЕТЯХ</h3>
+          <div class="flex gap-4 mt-2">
+            <img
+              src="img/./whatsapp-2 2.svg"
+              alt="social"
+              class="w-8 h-8 hover:scale-110 transition"
+            />
+            <img
+              src="./img/telegram-3 1.png"
+              alt="social"
+              class="w-8 h-8 hover:scale-110 transition"
+            />
+          </div>
+        </div>
+
+        <div class="bg-[#1a1a1a] p-8 rounded-lg shadow-lg" data-aos="fade-left">
+          <h3 class="text-2xl font-bold mb-4">Оставьте заявку</h3>
+          <p class="text-gray-300 mb-6">Заполните форму и мы Вам перезвоним!</p>
+
+          <form class="flex flex-col gap-4">
+            <input
+              type="text"
+              placeholder="Ваше имя"
+              class="px-4 py-3 rounded-lg text-black outline-none focus:ring-2 focus:ring-red-500 transition"
+            />
+
+            <select
+              class="px-4 py-3 rounded-lg text-black outline-none focus:ring-2 focus:ring-red-500 transition"
+            >
+              <option>Выберите интересующую услугу</option>
+              <option>Диагностика</option>
+              <option>Ремонт</option>
+              <option>Тюнинг</option>
+            </select>
+
+            <input
+              type="tel"
+              placeholder="+7 (999) 999-99-99"
+              class="px-4 py-3 rounded-lg text-black outline-none focus:ring-2 focus:ring-red-500 transition"
+            />
+
+            <button
+              class="bg-red-600 hover:bg-red-700 hover:scale-105 px-6 py-3 rounded-lg font-semibold transition duration-300"
+            >
+              ОТПРАВИТЬ
+            </button>
+          </form>
+
+          <p class="text-xs text-gray-400 mt-3">
+            Оставляя заявку, вы даете согласие на обработку персональных данных
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-black text-white mt-16">
+      <div class="w-full overflow-hidden">
+        <img
+          src="img/./Mapsicle Map.svg"
+          alt="Map"
+          class="w-[1600px] h-[550px] object-cover mx-auto"
+          data-aos="zoom-in"
+        />
+      </div>
+
+      <div
+        class="container mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6"
+      >
+        <div
+          class="flex flex-col items-center md:items-start space-y-2"
+          data-aos="fade-right"
+        >
+          <img src="img/./Vector (1).svg" alt="Logo" class="w-24" />
+          <p class="text-sm text-gray-400">© 2025 Company Name</p>
+          <p class="text-sm text-gray-500">Все права защищены</p>
+        </div>
+
+        <nav
+          class="flex flex-col md:flex-row md:space-x-8 text-center space-y-2 md:space-y-0"
+          data-aos="fade-up"
+        >
+          <a href="#" class="hover:text-red-500 transition">Услуги</a>
+          <a href="#" class="hover:text-red-500 transition">Преимущества</a>
+          <a href="#" class="hover:text-red-500 transition">Наши работы</a>
+          <a href="#" class="hover:text-red-500 transition">Контакты</a>
+        </nav>
+
+        <div
+          class="flex flex-col items-center md:items-end space-y-2"
+          data-aos="fade-left"
+        >
+          <button class="flex items-center gap-2 hover:text-red-500 transition">
+            <img
+              src="img/./ferrari_logo_icon_145829 2.svg"
+              alt="Up Icon"
+              class="w-8 h-8"
+            />
+            <span>Наверх</span>
+          </button>
+          <a
+            href="#"
+            class="text-gray-400 hover:text-red-500 transition text-sm"
+          >
+            Политика конфиденциальности
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const worksSlider = document.getElementById("worksSlider");
+      const modelsSlider = document.getElementById("modelsSlider");
+
+      function slideWorks(dir) {
+        worksSlider.scrollBy({ left: dir * 320, behavior: "smooth" });
+      }
+
+      function slideModels(dir) {
+        modelsSlider.scrollBy({ left: dir * 240, behavior: "smooth" });
+      }
+    </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
